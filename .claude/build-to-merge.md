@@ -1,3 +1,3 @@
-# Build to merge — ttug-draft-probe-test
+# Build to merge — ttug-plugin-testbed
 
-PR: draft
+Admin merge: allowed on TheThumbsupguy's word · required checks: none
